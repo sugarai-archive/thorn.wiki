@@ -9,7 +9,14 @@ TODO:
 
 * Investigate the following:
 
-3) Dashboards Accessing someone else's dashboard should not let a user delete another user's dashboard:
+  1) Metadata Handler generateFieldValue decimals should only return a number with at most 3 digits before and 2 after the decimal:
+     TypeError: Cannot read property 'length' of undefined
+      at Context.it (tests/metadata-handler.js:129:35)
+      at Test.Runnable.run (node_modules/co-mocha/lib/co-mocha.js:43:16)
+
+* Investigate the following:
+
+ 3) Dashboards Accessing someone else's dashboard should not let a user delete another user's dashboard:
      TypeError: Cannot read property 'statusCode' of undefined
       at .<anonymous> (node_modules/chakram/lib/assertions/statuscode.js:15:44)
       at ctx.(anonymous function) (node_modules/chai/lib/chai/utils/addMethod.js:41:25)
@@ -31,7 +38,7 @@ TODO:
 
 * Investigate the following:
 
-1) Dashboards Accessing one's own dashboard should allow user to manage his own dashboard:
+ 1) Dashboards Accessing one's own dashboard should allow user to manage his own dashboard:
      TypeError: Cannot read property 'access_token' of undefined
       at UserAgent._updateAuthState (node_modules/@sugarcrm/thorn/dist/index.js:609:51)
       at _fulfilled (node_modules/q/q.js:834:54)
