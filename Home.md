@@ -54,6 +54,10 @@ This is related:
 
 response blew up. response: {"error":{"code":"ECONNRESET"},"jar":{"_jar":{"version":"tough-cookie@2.2.2","storeType":"MemoryCookieStore","rejectPublicSuffixes":true,"cookies":[]}},"url":"http://localhost/ent/sugarcrm/rest/v10/oauth2/token","responseTime":1188.219061}
 
+May be related:
+
+[Wed Feb 01 11:45:45.062920 2017] [core:notice] [pid 85] AH00052: child pid 305 exit signal Bus error (10)
+
 * Review all unit tests and check if it makes sense to convert them to yield style.
 * Review all unit tests and clean environment related variables in order to start setting them inside the before statement and cleaning them out inside the after statement.
 
