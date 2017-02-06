@@ -2,7 +2,7 @@
 
 * Start using templates for variable usage within strings, see [here](https://github.com/sugarcrm/thorn/pull/113#discussion_r99701779).
 
-* Review all unit tests and do memory related improvements like: stop using arrow functions and replace variable declaration by class properties where it makes sense / is possible, see [here](https://mochajs.org/#arrow-functions) and [here](https://github.com/mochajs/mocha/issues/1991) for related documentation.
+* Review all unit tests and do memory related improvements like: stop using arrow functions and replace variable declaration by class properties where it makes sense / is possible, see [here](https://mochajs.org/#arrow-functions), [here](https://github.com/mochajs/mocha/issues/1991) and [here](https://github.com/mochajs/mocha/pull/2037/files#diff-4a656b66bad3c16dbd55461360e30356R22) for related documentation.
 
 * Investigate the following:
 
