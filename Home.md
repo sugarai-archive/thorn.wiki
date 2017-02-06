@@ -1,4 +1,8 @@
-TODO:
+# TODO
+
+* Start using templates for variable usage within strings, see [here](https://github.com/sugarcrm/thorn/pull/113#discussion_r99701779).
+
+* Review all unit tests and do memory related improvements like: stop using arrow functions and replace variable declaration by class properties where it makes sense / is possible, see [here](https://mochajs.org/#arrow-functions) and [here](https://github.com/mochajs/mocha/issues/1991) for related documentation.
 
 * Investigate the following:
 
@@ -35,8 +39,5 @@ TODO:
       at flush (node_modules/q/q.js:125:13)
       at _combinedTickCallback (internal/process/next_tick.js:67:7)
       at process._tickCallback (internal/process/next_tick.js:98:9)
-
-* Review all unit tests and check if it makes sense to convert them to yield style.
-* Review all unit tests and clean environment related variables in order to start setting them inside the before statement and cleaning them out inside the after statement.
 
 
