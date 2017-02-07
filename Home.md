@@ -40,4 +40,6 @@
       at _combinedTickCallback (internal/process/next_tick.js:67:7)
       at process._tickCallback (internal/process/next_tick.js:98:9)
 
+* Investigate using `expect(new Promise).to.be.a('promise')` instead of `isPromise(new Promise)` in tests/index.js.
 
+  1) The error that comes up when switching it out is: "Error: Some expectation promises were not fulfilled before the test finished. Ensure you are waiting for all the expectations to run"
