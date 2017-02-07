@@ -43,3 +43,5 @@
 * Investigate using `expect(new Promise).to.be.a('promise')` instead of `isPromise(new Promise)` in tests/index.js.
 
   1) The error that comes up when switching it out is: "Error: Some expectation promises were not fulfilled before the test finished. Ensure you are waiting for all the expectations to run"
+
+* Develop safeguards against re-using usernames. For example, if a customer instance already has a user "Jane", we're in trouble. Maybe we should map the passed in username to some sort of generated user name on the Thorn side. We could completely encapsulate the actual username that is created, so test writers would use `Agent.as('Jane')`, but Thorn could map that to 'SugarTestJane123' internally. 
