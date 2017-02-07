@@ -21,6 +21,7 @@
 * Investigate the following:
 
  3) Dashboards Accessing someone else's dashboard should not let a user delete another user's dashboard:
+     ```
      TypeError: Cannot read property 'statusCode' of undefined
       at .<anonymous> (node_modules/chakram/lib/assertions/statuscode.js:15:44)
       at ctx.(anonymous function) (node_modules/chai/lib/chai/utils/addMethod.js:41:25)
@@ -39,6 +40,7 @@
       at flush (node_modules/q/q.js:125:13)
       at _combinedTickCallback (internal/process/next_tick.js:67:7)
       at process._tickCallback (internal/process/next_tick.js:98:9)
+      ```
 
 * Investigate using `expect(new Promise).to.be.a('promise')` instead of `isPromise(new Promise)` in tests/index.js.
 
