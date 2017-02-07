@@ -45,3 +45,5 @@
   1) The error that comes up when switching it out is: "Error: Some expectation promises were not fulfilled before the test finished. Ensure you are waiting for all the expectations to run"
 
 * Develop safeguards against re-using usernames. For example, if a customer instance already has a user "Jane", we're in trouble. In some early versions of the notes, we used namespaces for our created records. So, the "Jane" for the Dashboards tests would have a username like "DashboardsJane".
+
+  1) This might be solved through documentation and our recommendation that test writers properly namespace their usernames.
