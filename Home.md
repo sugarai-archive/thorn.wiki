@@ -51,3 +51,5 @@
   1) This might be solved through documentation and our recommendation that test writers properly namespace their usernames.
 
   2) See https://github.com/sugarcrm/Mango/pull/33422 for more information.
+
+  3) Alternatively, see https://github.com/sugarcrm/Mango/pull/33425 and https://github.com/sugarcrm/thorn/pull/122
