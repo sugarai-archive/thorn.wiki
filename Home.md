@@ -53,3 +53,4 @@
   2) See https://github.com/sugarcrm/Mango/pull/33422 for more information.
 
   3) Alternatively, see https://github.com/sugarcrm/thorn/pull/122
+* Cache the metadata, especially for development. Maybe we should have a way to tell the metadata-fetcher to write the metadata out to a file, and another way to tell it to read from that file.
