@@ -54,3 +54,5 @@
 
   3) Alternatively, see https://github.com/sugarcrm/thorn/pull/122
 * Cache the metadata, especially for development. Maybe we should have a way to tell the metadata-fetcher to write the metadata out to a file, and another way to tell it to read from that file.
+
+* Split the index.js tests, as that file is becoming very large.
