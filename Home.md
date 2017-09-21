@@ -13,13 +13,6 @@
 
 * Investigate the following:
 
-  1) Metadata Handler generateFieldValue decimals should only return a number with at most 3 digits before and 2 after the decimal:
-     TypeError: Cannot read property 'length' of undefined
-      at Context.it (tests/metadata-handler.js:129:35)
-      at Test.Runnable.run (node_modules/co-mocha/lib/co-mocha.js:43:16)
-
-* Investigate the following:
-
  3) Dashboards Accessing someone else's dashboard should not let a user delete another user's dashboard:
      ```
      TypeError: Cannot read property 'statusCode' of undefined
