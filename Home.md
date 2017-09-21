@@ -46,13 +46,6 @@
 
   1) The error that comes up when switching it out is: "Error: Some expectation promises were not fulfilled before the test finished. Ensure you are waiting for all the expectations to run"
 
-* Develop safeguards against re-using usernames. For example, if a customer instance already has a user "Jane", we're in trouble. In some early versions of the notes, we used namespaces for our created records. So, the "Jane" for the Dashboards tests would have a username like "DashboardsJane".
-
-  1) This might be solved through documentation and our recommendation that test writers properly namespace their usernames.
-
-  2) See https://github.com/sugarcrm/Mango/pull/33422 for more information.
-
-  3) Alternatively, see https://github.com/sugarcrm/thorn/pull/122
 * Cache the metadata, especially for development. Maybe we should have a way to tell the metadata-fetcher to write the metadata out to a file, and another way to tell it to read from that file.
 
 * Split the index.js tests, as that file is becoming very large.
